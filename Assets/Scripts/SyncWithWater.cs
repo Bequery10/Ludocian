@@ -3,30 +3,60 @@ using UnityEngine;
 
 public class SyncWithWater : MonoBehaviour
 {
-    public float amplitudeX = 10f; // Max rotation angle on X
-    public float amplitudeY = 5f; // Max rotation angle on Y
-    public float period = 2f;      // Duration of one full motion cycle (seconds)
+    public float bobHeight = 0.002f;      // Vertical bobbing distance
+    public float bobSpeed = 1f;         // Speed of vertical bobbing
+    public float tiltAmplitudeX = 8f;   // Max tilt on X axis
+    public float tiltAmplitudeZ = 5f;   // Max tilt on Z axis
+    public float tiltSpeed = 0.7f;      // Speed of tilting
+    
+    private Vector3 basePosition;
     private Vector3 baseRotation;
 
-    private int[] directions = { -1, 1 };
-    private int direction1;
-    private int direction2;
+    // three random sign variables that will be either 1 or -1
+    private int sign1;
+    private int sign2;
+    private int sign3;
+
+    private float signUpdateTimer = 0f;
+    private float signUpdateInterval = 5f; // Update every 10 seconds
+
     void Start()
     {
+        basePosition = transform.position;
         baseRotation = transform.eulerAngles;
-        direction1 = directions[Random.Range(0, directions.Length)];
-        direction2 = directions[Random.Range(0, directions.Length)];
+
+        // initialize signs to either -1 or 1
+        RandomizeSigns();
     }
 
     void Update()
     {
-        float t = (Time.time % period) / period; // Normalized time [0,1] in the cycle
+        // Update timer and refresh signs every 10 seconds
+        signUpdateTimer += Time.deltaTime;
+        if (signUpdateTimer >= signUpdateInterval)
+        {
+            RandomizeSigns();
+            signUpdateTimer = 0f;
+        }
 
-        // Harmonic motion using sine (starts and ends at 0)
-        float rotX = Mathf.Sin(t * Mathf.PI * 2) * amplitudeX;
-        float rotY = Mathf.Sin(t * Mathf.PI * 2 + Mathf.PI / 2) * amplitudeY; // phase offset for variety
+        float time = Time.time;
 
-        // Set rotation, always returning to baseRotation at the end of each period
-        transform.eulerAngles = baseRotation + new Vector3(rotX * direction1, rotY * direction2, 0);
+        // Vertical bobbing - primary water motion
+        float bobY = Mathf.Sin(time * bobSpeed * Mathf.PI) * bobHeight;
+
+        // Gentle tilting using different frequencies for organic feel
+        float tiltX = Mathf.Sin(time * tiltSpeed * 0.8f) * tiltAmplitudeX;
+        float tiltZ = Mathf.Cos(time * tiltSpeed * 0.6f) * tiltAmplitudeZ; // cosine for offset
+
+        // Apply position and rotation
+        transform.position = basePosition + new Vector3(0, bobY * sign1, 0);
+        transform.eulerAngles = baseRotation + new Vector3(tiltX * sign2, 0, tiltZ * sign3);
+    }
+
+    void RandomizeSigns()
+    {
+        sign1 = Random.value < 0.5f ? -1 : 1;
+        sign2 = Random.value < 0.5f ? -1 : 1;
+        sign3 = Random.value < 0.5f ? -1 : 1;
     }
 }
