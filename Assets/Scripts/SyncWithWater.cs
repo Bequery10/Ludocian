@@ -1,24 +1,23 @@
-using UnityEditor.Experimental.GraphView;
 using UnityEngine;
 
 public class SyncWithWater : MonoBehaviour
 {
-    public float bobHeight = 0.002f;      // Vertical bobbing distance
-    public float bobSpeed = 1f;         // Speed of vertical bobbing
-    public float tiltAmplitudeX = 8f;   // Max tilt on X axis
-    public float tiltAmplitudeZ = 5f;   // Max tilt on Z axis
-    public float tiltSpeed = 0.7f;      // Speed of tilting
-    
+    public float bobHeight = 0.003f;     // Vertical bobbing distance
+    public float bobSpeed = 0.3f;           // Speed of vertical bobbing
+    public float tiltAmplitudeX = 1f;     // Max tilt on X axis
+    public float tiltAmplitudeZ = 3f;     // Max tilt on Z axis
+    public float tiltSpeed = 0.3f;        // Speed of tilting
+
     private Vector3 basePosition;
     private Vector3 baseRotation;
 
-    // three random sign variables that will be either 1 or -1
-    private int sign1;
-    private int sign2;
-    private int sign3;
+    // Use float for smooth transition
+    private float sign1, sign2, sign3;
+    private float targetSign1, targetSign2, targetSign3;
+    private float signTransitionSpeed = 0.5f; // Adjust for smoothness
 
     private float signUpdateTimer = 0f;
-    private float signUpdateInterval = 5f; // Update every 10 seconds
+    private float signUpdateInterval = 5f; // Update every 5 seconds
 
     void Start()
     {
@@ -27,17 +26,25 @@ public class SyncWithWater : MonoBehaviour
 
         // initialize signs to either -1 or 1
         RandomizeSigns();
+        sign1 = targetSign1;
+        sign2 = targetSign2;
+        sign3 = targetSign3;
     }
 
     void Update()
     {
-        // Update timer and refresh signs every 10 seconds
+        // Update timer and refresh signs every interval
         signUpdateTimer += Time.deltaTime;
         if (signUpdateTimer >= signUpdateInterval)
         {
             RandomizeSigns();
             signUpdateTimer = 0f;
         }
+
+        // Smoothly interpolate sign values
+        sign1 = Mathf.Lerp(sign1, targetSign1, Time.deltaTime * signTransitionSpeed);
+        sign2 = Mathf.Lerp(sign2, targetSign2, Time.deltaTime * signTransitionSpeed);
+        sign3 = Mathf.Lerp(sign3, targetSign3, Time.deltaTime * signTransitionSpeed);
 
         float time = Time.time;
 
@@ -55,8 +62,8 @@ public class SyncWithWater : MonoBehaviour
 
     void RandomizeSigns()
     {
-        sign1 = Random.value < 0.5f ? -1 : 1;
-        sign2 = Random.value < 0.5f ? -1 : 1;
-        sign3 = Random.value < 0.5f ? -1 : 1;
+        targetSign1 = Random.value < 0.5f ? -1f : 1f;
+        targetSign2 = Random.value < 0.5f ? -1f : 1f;
+        targetSign3 = Random.value < 0.5f ? -1f : 1f;
     }
 }

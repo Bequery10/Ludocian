@@ -537,11 +537,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &7816067
 Animator:
   serializedVersion: 5
@@ -1167,11 +1167,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &29403430
 Animator:
   serializedVersion: 5
@@ -1315,11 +1315,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &35908049
 Animator:
   serializedVersion: 5
@@ -1909,11 +1909,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &75103375
 Animator:
   serializedVersion: 5
@@ -2283,11 +2283,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &80705760
 Animator:
   serializedVersion: 5
@@ -3189,11 +3189,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &118071650
 Animator:
   serializedVersion: 5
@@ -3267,11 +3267,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &126494844
 Animator:
   serializedVersion: 5
@@ -4415,11 +4415,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &175513373
 Animator:
   serializedVersion: 5
@@ -5699,11 +5699,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &220372502
 Animator:
   serializedVersion: 5
@@ -5855,11 +5855,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &236346086
 Animator:
   serializedVersion: 5
@@ -6435,11 +6435,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &265936896
 Animator:
   serializedVersion: 5
@@ -6513,11 +6513,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &267552398
 Animator:
   serializedVersion: 5
@@ -6801,11 +6801,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &277103404
 Animator:
   serializedVersion: 5
@@ -7599,11 +7599,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &308900449
 Animator:
   serializedVersion: 5
@@ -8113,11 +8113,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &327868721
 Animator:
   serializedVersion: 5
@@ -8615,11 +8615,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &348599428
 Animator:
   serializedVersion: 5
@@ -9069,11 +9069,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &359274697
 Animator:
   serializedVersion: 5
@@ -9225,11 +9225,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &361450688
 Animator:
   serializedVersion: 5
@@ -12057,11 +12057,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &540183590
 Animator:
   serializedVersion: 5
@@ -12707,11 +12707,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &561097134
 Animator:
   serializedVersion: 5
@@ -12941,11 +12941,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &567929529
 Animator:
   serializedVersion: 5
@@ -14519,11 +14519,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &627807463
 Animator:
   serializedVersion: 5
@@ -14597,11 +14597,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &628335997
 Animator:
   serializedVersion: 5
@@ -15371,11 +15371,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &656721969
 Animator:
   serializedVersion: 5
@@ -15589,11 +15589,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &666285806
 Animator:
   serializedVersion: 5
@@ -16387,11 +16387,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &708004987
 Animator:
   serializedVersion: 5
@@ -16691,11 +16691,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &713853689
 Animator:
   serializedVersion: 5
@@ -16847,11 +16847,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &717763956
 Animator:
   serializedVersion: 5
@@ -17703,11 +17703,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &750239063
 Animator:
   serializedVersion: 5
@@ -18517,11 +18517,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &790364959
 Animator:
   serializedVersion: 5
@@ -19290,11 +19290,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &820007816
 Animator:
   serializedVersion: 5
@@ -19734,11 +19734,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &826736495
 Animator:
   serializedVersion: 5
@@ -20186,11 +20186,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &850462611
 Animator:
   serializedVersion: 5
@@ -20412,11 +20412,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &860492765
 Animator:
   serializedVersion: 5
@@ -20850,11 +20850,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &879441724
 Animator:
   serializedVersion: 5
@@ -22092,11 +22092,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &923320193
 Animator:
   serializedVersion: 5
@@ -22804,11 +22804,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &961829904
 Animator:
   serializedVersion: 5
@@ -22882,11 +22882,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &963034103
 Animator:
   serializedVersion: 5
@@ -23413,11 +23413,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &981433003
 Animator:
   serializedVersion: 5
@@ -23569,11 +23569,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &985247912
 Animator:
   serializedVersion: 5
@@ -23725,11 +23725,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &990142564
 Animator:
   serializedVersion: 5
@@ -24255,11 +24255,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1029378126
 Animator:
   serializedVersion: 5
@@ -24835,11 +24835,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1053037320
 Animator:
   serializedVersion: 5
@@ -25555,11 +25555,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1087624331
 Animator:
   serializedVersion: 5
@@ -26349,11 +26349,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1132468326
 Animator:
   serializedVersion: 5
@@ -26699,11 +26699,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1167446024
 Animator:
   serializedVersion: 5
@@ -27283,11 +27283,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1190805375
 Animator:
   serializedVersion: 5
@@ -27431,11 +27431,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1196890437
 Animator:
   serializedVersion: 5
@@ -28011,11 +28011,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1212697950
 Animator:
   serializedVersion: 5
@@ -28155,11 +28155,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1216635353
 Animator:
   serializedVersion: 5
@@ -28369,11 +28369,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1220695620
 Animator:
   serializedVersion: 5
@@ -29159,11 +29159,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1255270442
 Animator:
   serializedVersion: 5
@@ -33255,11 +33255,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1435691648
 Animator:
   serializedVersion: 5
@@ -33543,11 +33543,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1444136221
 Animator:
   serializedVersion: 5
@@ -34715,11 +34715,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1513621977
 Animator:
   serializedVersion: 5
@@ -35380,11 +35380,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1544161945
 Animator:
   serializedVersion: 5
@@ -35606,11 +35606,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1549672350
 Animator:
   serializedVersion: 5
@@ -36198,11 +36198,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1583941842
 Animator:
   serializedVersion: 5
@@ -36420,11 +36420,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1600754607
 Animator:
   serializedVersion: 5
@@ -36498,11 +36498,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1603156995
 Animator:
   serializedVersion: 5
@@ -37066,11 +37066,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1625766873
 Animator:
   serializedVersion: 5
@@ -37782,11 +37782,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1665160346
 Animator:
   serializedVersion: 5
@@ -38288,11 +38288,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1679309166
 Animator:
   serializedVersion: 5
@@ -38436,11 +38436,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1684672460
 Animator:
   serializedVersion: 5
@@ -38670,11 +38670,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1687461921
 Animator:
   serializedVersion: 5
@@ -38888,11 +38888,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1692260393
 Animator:
   serializedVersion: 5
@@ -39468,11 +39468,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1725589806
 Animator:
   serializedVersion: 5
@@ -40040,11 +40040,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1746608218
 Animator:
   serializedVersion: 5
@@ -40834,11 +40834,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1783186955
 Animator:
   serializedVersion: 5
@@ -41138,11 +41138,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1787335135
 Animator:
   serializedVersion: 5
@@ -41698,11 +41698,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1806985249
 Animator:
   serializedVersion: 5
@@ -42208,11 +42208,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1826665232
 Animator:
   serializedVersion: 5
@@ -42800,11 +42800,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1844632271
 Animator:
   serializedVersion: 5
@@ -42878,11 +42878,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1849757614
 Animator:
   serializedVersion: 5
@@ -44888,11 +44888,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1937197329
 Animator:
   serializedVersion: 5
@@ -45608,11 +45608,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1971452926
 Animator:
   serializedVersion: 5
@@ -46032,11 +46032,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1988821970
 Animator:
   serializedVersion: 5
@@ -46110,11 +46110,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &1991668319
 Animator:
   serializedVersion: 5
@@ -47394,11 +47394,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &2044834737
 Animator:
   serializedVersion: 5
@@ -47916,11 +47916,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &2071359541
 Animator:
   serializedVersion: 5
@@ -48150,11 +48150,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &2074771980
 Animator:
   serializedVersion: 5
@@ -49088,11 +49088,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &2117480537
 Animator:
   serializedVersion: 5
@@ -49314,11 +49314,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &2124571374
 Animator:
   serializedVersion: 5
@@ -49462,11 +49462,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bobHeight: 0.002
-  bobSpeed: 1
-  tiltAmplitudeX: 8
-  tiltAmplitudeZ: 5
-  tiltSpeed: 0.7
+  bobHeight: 0.003
+  bobSpeed: 0.3
+  tiltAmplitudeX: 1
+  tiltAmplitudeZ: 3
+  tiltSpeed: 0.3
 --- !u!95 &2133224737
 Animator:
   serializedVersion: 5

@@ -51,5 +51,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "Kizma_Birader.sln"
+    "dotnet.defaultSolution": "LudoBay.sln"
 }
