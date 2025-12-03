@@ -1,0 +1,11 @@
+Model Information:
+* title:	Pirates Of The Caraïben Aztec Gold Coin
+* source:	https://sketchfab.com/3d-models/pirates-of-the-caraiben-aztec-gold-coin-946ed34b324142d09727682f99944163
+* author:	Julien Kepper (https://sketchfab.com/Julien_kepper)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Pirates Of The Caraïben Aztec Gold Coin" (https://sketchfab.com/3d-models/pirates-of-the-caraiben-aztec-gold-coin-946ed34b324142d09727682f99944163) by Julien Kepper (https://sketchfab.com/Julien_kepper) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
