@@ -16,12 +16,8 @@ public class PlatformManager : MonoBehaviour
 
     public bool reposition = false;
 
-    enum Team
-    {
-        A, B, C, D
-    }
 
-    void start_pawn(GameObject pawn_object, Team team)
+    void start_pawn(GameObject pawn_object, GameplayManager.Team team)
     {
 
     }
