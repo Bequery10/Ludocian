@@ -100,3 +100,5 @@ InitTestScene*.unity*
 
 #CUSTOM
 .vscode/
+/Library
+/Library
