@@ -91,12 +91,13 @@ public class SmallPlatformScript : MonoBehaviour
             // Detach the child
             childToDetach.SetParent(null);
 
-            // Start falling animation instead of adding Rigidbody
+            StartCoroutine(RotateOverTime(Vector3.forward * 90, rotationDuration));
+
             StartCoroutine(FallDown(childToDetach, fallingDuration, 5f)); // 5 units down
+        
+             StartCoroutine(RotateOverTime(Vector3.back * 90, rotationDuration));        
         }
 
-        // Start animated rotation
-        StartCoroutine(RotateOverTime(Vector3.forward * 90, rotationDuration));
     }
 
     IEnumerator FallDown(Transform obj, float duration, float distance)
