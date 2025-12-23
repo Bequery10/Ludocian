@@ -5,13 +5,13 @@ using UnityEngine;
 public class SmallPlatformScript : MonoBehaviour
 {
     public float bobHeight = 0.003f;     // Vertical bobbing distance
-    public float bobSpeed = 0.3f;           // Speed of vertical bobbing
-    public float tiltAmplitudeX = 1f;     // Max tilt on X axis
-    public float tiltAmplitudeZ = 3f;     // Max tilt on Z axis
-    public float tiltSpeed = 0.3f;        // Speed of tilting
+    public float bobSpeed = 0.3f;        // Speed of vertical bobbing
+    public float tiltAmplitudeX = 1f;    // Max tilt on X axis
+    public float tiltAmplitudeZ = 3f;    // Max tilt on Z axis
+    public float tiltSpeed = 0.3f;       // Speed of tilting
 
-    public float rotationDuration = 1f; // Duration in seconds
-    public float fallingDuration = 2f; // Duration in seconds
+    public float rotationDuration = 1f;  // Duration in seconds
+    public float fallingDuration = 2f;   // Duration in seconds
     public float placementDuration = 1.2f; 
     private Vector3 basePosition;
     private Vector3 baseRotation;
@@ -23,7 +23,6 @@ public class SmallPlatformScript : MonoBehaviour
 
     private float signUpdateTimer = 0f;
     private float signUpdateInterval = 5f; // Update every 5 seconds
-
 
     void Start()
     {
@@ -73,7 +72,7 @@ public class SmallPlatformScript : MonoBehaviour
         targetSign3 = Random.value < 0.5f ? -1f : 1f;
     }
 
-    public void Take_down()
+    public GameObject Take_down()
     {
         // Find the child that is not named "bouncing_platform"
         Transform childToDetach = null;
@@ -91,13 +90,42 @@ public class SmallPlatformScript : MonoBehaviour
             // Detach the child
             childToDetach.SetParent(null);
 
-            StartCoroutine(RotateOverTime(Vector3.forward * 90, rotationDuration));
-
-            StartCoroutine(FallDown(childToDetach, fallingDuration, 5f)); // 5 units down
-        
-             StartCoroutine(RotateOverTime(Vector3.back * 90, rotationDuration));        
+            StartCoroutine(TakeDownSequence(childToDetach));
         }
 
+        return childToDetach.gameObject;
+    }
+
+    private IEnumerator TakeDownSequence(Transform childToDetach)
+    {
+        // Start both coroutines at the same time
+        IEnumerator rotate = RotateOverTime(Vector3.forward * 90, rotationDuration);
+        IEnumerator fall = FallDown(childToDetach, fallingDuration, 5f);
+
+        // Wait for both to finish
+        yield return StartCoroutine(RunCoroutinesTogether(rotate, fall));
+
+        // Then run the third
+        yield return StartCoroutine(RotateOverTime(Vector3.back * 90, rotationDuration));
+    }
+
+    private IEnumerator RunCoroutinesTogether(IEnumerator a, IEnumerator b)
+    {
+        bool aDone = false, bDone = false;
+
+        // Start both
+        Coroutine ca = StartCoroutine(Wrap(a, () => aDone = true));
+        Coroutine cb = StartCoroutine(Wrap(b, () => bDone = true));
+
+        // Wait for both to finish
+        while (!aDone || !bDone)
+            yield return null;
+    }
+
+    private IEnumerator Wrap(IEnumerator routine, System.Action onComplete)
+    {
+        yield return StartCoroutine(routine);
+        onComplete();
     }
 
     IEnumerator FallDown(Transform obj, float duration, float distance)
@@ -128,10 +156,8 @@ public class SmallPlatformScript : MonoBehaviour
         transform.rotation = to;
     }
 
-
     public void Place(GameObject character, GameObject previousPlatform)
     {
-
         foreach (Transform child in transform)
         {
             if (child.name != "bouncing_platform")
@@ -168,5 +194,4 @@ public class SmallPlatformScript : MonoBehaviour
         // Attach character to this object
         character.SetParent(transform);
     }
-
 }
