@@ -2,12 +2,17 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using System.IO;
+using System.Linq;
+using System;
 
 public class Main_menu_script : MonoBehaviour
 {
+    int[] dice_sum = new int[4] {0,0,0,0};
 
     public void OnPlayButton()
     {
+        WriteScoresToFile();
         SceneManager.LoadScene("GameMenu");
     }
 
@@ -21,6 +26,11 @@ public class Main_menu_script : MonoBehaviour
         #endif
     }
 
+    public void OnFinishButton()
+    {
+        SceneManager.LoadScene("EndMenu");
+    }
+
     void Start()
     {
         
@@ -30,5 +40,20 @@ public class Main_menu_script : MonoBehaviour
     {
         
     }
-    // Called when Play button is pressed
+    
+    // ...existing code...
+
+void WriteScoresToFile()
+    {
+        string path = "Assets/Scripts/scores.txt";
+        string content = string.Join(",", dice_sum);
+        try
+        {
+            File.WriteAllText(path, content);
+        }
+        catch (Exception e)
+        {
+            UnityEngine.Debug.LogError("Failed to write scores: " + e.Message);
+        }
+    }
 }

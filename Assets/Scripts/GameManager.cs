@@ -7,6 +7,7 @@ using System.Linq;
 using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
+using System.Diagnostics;
 
 public class GameplayManager : MonoBehaviour
 {
@@ -33,6 +34,8 @@ public class GameplayManager : MonoBehaviour
     IEnumerable<int> black_pearl_lines;
     IEnumerable<int> jack_sparrow_lines;
 
+    int[] dice_sum = new int[4] {0,0,0,0};
+
     void enter_new_pawn(int dice)
     {
         GameObject obj = spinning_platforms[turn].Leave();
@@ -49,6 +52,10 @@ public class GameplayManager : MonoBehaviour
         pawns[turn].x_coord = coord.x;
         pawns[turn].y_coord = coord.y;
         pawns[turn].side = coord.z;
+
+        dice_sum = ReadScoresFromFile();
+        dice_sum[turn] += dice;
+        WriteScoresToFile();
     }
 
     void play_existing_pawn(int dice)
@@ -66,6 +73,10 @@ public class GameplayManager : MonoBehaviour
         pawns[turn].x_coord = coord.x;
         pawns[turn].y_coord = coord.y;
         pawns[turn].side = coord.z;
+
+        dice_sum = ReadScoresFromFile();
+        dice_sum[turn] += dice;
+        WriteScoresToFile();
 
         handle_returning_pawn(coord);
     }
@@ -148,16 +159,101 @@ public class GameplayManager : MonoBehaviour
         for (int i = 0; i < pawns.Length; i++)
             pawns[i] = new PawnInfo();
 
-        ai_content = File.ReadAllText("Assets/Scripts/dist/backup_dialog.json");
+        ai_content = "";
+        try
+        {
+            RunScriptWithTimeout("get_ai_response", 5);
+            ai_content = File.ReadAllText("Assets/Scripts/dist/dialog.json");
+            if (ai_content == null || ai_content.Length < 10)
+            {
+                ai_content = File.ReadAllText("Assets/Scripts/dist/backup_dialog.json");
+            }
+        }
+        catch (Exception e)
+        {
+            ai_content = File.ReadAllText("Assets/Scripts/dist/backup_dialog.json");
+        }
 
-        elizabeth_swann_lines  = ai_content.AllIndexesOf("Elizabeth Swann: ");
-        davy_jones_lines       = ai_content.AllIndexesOf("Davy Jones: ");
-        black_pearl_lines      = ai_content.AllIndexesOf("Black Pearl: ");
-        jack_sparrow_lines     = ai_content.AllIndexesOf("Jack Sparrow: ");
+        if (string.IsNullOrEmpty(ai_content) || ai_content.Length < 10)
+        {
+            ai_content = File.ReadAllText("Assets/Scripts/dist/backup_dialog.json");
+        }
+
+        elizabeth_swann_lines = ai_content.AllIndexesOf("Elizabeth Swann: ");
+        davy_jones_lines = ai_content.AllIndexesOf("Davy Jones: ");
+        black_pearl_lines = ai_content.AllIndexesOf("Black Pearl: ");
+        jack_sparrow_lines = ai_content.AllIndexesOf("Jack Sparrow: ");
     }
 
     void Update()
     {
 
+    }
+
+    void RunScriptWithTimeout(string fileName, int timeoutSeconds)
+    {
+        string filePath = Path.Combine("Assets/Scripts/dist", fileName);
+        ProcessStartInfo startInfo = new ProcessStartInfo
+        {
+            FileName = filePath,
+            UseShellExecute = false,
+            RedirectStandardOutput = true,
+            RedirectStandardError = true
+        };
+        using (Process process = new Process())
+        {
+            process.StartInfo = startInfo;
+            process.Start();
+            if (!process.WaitForExit(timeoutSeconds * 1000))
+            {
+                process.Kill();
+                UnityEngine.Debug.LogWarning("Script execution timed out and was terminated.");
+            }
+            else
+            {
+                string output = process.StandardOutput.ReadToEnd();
+                string error = process.StandardError.ReadToEnd();
+                UnityEngine.Debug.Log("Script output: " + output);
+                if (!string.IsNullOrEmpty(error))
+                    UnityEngine.Debug.LogError("Script error: " + error);
+            }
+        }
+    }
+
+    void WriteScoresToFile()
+    {
+        string path = "Assets/Scripts/scores.txt";
+        string content = string.Join(",", dice_sum);
+        try
+        {
+            File.WriteAllText(path, content);
+        }
+        catch (Exception e)
+        {
+            UnityEngine.Debug.LogError("Failed to write scores: " + e.Message);
+        }
+    }
+
+    int[] ReadScoresFromFile()
+    {
+        string path = "Assets/Scripts/scores.txt";
+        try
+        {
+            if (File.Exists(path))
+            {
+                string content = File.ReadAllText(path);
+                return content.Split(',').Select(int.Parse).ToArray();
+            }
+            else
+            {
+                UnityEngine.Debug.LogWarning("Scores file not found.");
+                return new int[4] {0,0,0,0};
+            }
+        }
+        catch (Exception e)
+        {
+            UnityEngine.Debug.LogError("Failed to read scores: " + e.Message);
+            return new int[4] {0,0,0,0};
+        }
     }
 }

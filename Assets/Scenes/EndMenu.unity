@@ -360,6 +360,7 @@ GameObject:
   m_Component:
   - component: {fileID: 634677083}
   - component: {fileID: 634677084}
+  - component: {fileID: 634677085}
   - component: {fileID: 634677082}
   - component: {fileID: 634677081}
   - component: {fileID: 634677080}
@@ -467,6 +468,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e551c7b331ed84ee8b06149906b49432, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &634677085
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 634677079}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: caca3e9cb03e148de9a34eb354576989, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  text: {fileID: 2047442349}
 --- !u!1 &671955263
 GameObject:
   m_ObjectHideFlags: 0
