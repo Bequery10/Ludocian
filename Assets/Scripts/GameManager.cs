@@ -2,8 +2,10 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Drawing;
+using System.IO;
 using System.Linq;
 using TMPro;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class GameplayManager : MonoBehaviour
@@ -20,8 +22,16 @@ public class GameplayManager : MonoBehaviour
     public PlatformManager platform_manager;
 
     public TextMeshPro dice_text;
+    public TextMeshProUGUI speak_bubble_text;
+    public TextMeshProUGUI turn_informatic_text;
 
     public int turn = 0;
+
+    string ai_content;
+    IEnumerable<int> elizabeth_swann_lines;
+    IEnumerable<int> davy_jones_lines;
+    IEnumerable<int> black_pearl_lines;
+    IEnumerable<int> jack_sparrow_lines;
 
     void enter_new_pawn(int dice)
     {
@@ -97,6 +107,19 @@ public class GameplayManager : MonoBehaviour
 
     }
 
+    string getBetween(string strSource, int start, string strEnd)
+    {
+        if (strSource.Contains(strEnd))
+        {
+            int Start, End;
+            Start = start;
+            End = strSource.IndexOf(strEnd, Start);
+            return strSource.Substring(Start, End - Start);
+        }
+
+        return "";
+    }
+
     public void make_move()
     {
         int dice = UnityEngine.Random.Range(1, 6);
@@ -107,6 +130,16 @@ public class GameplayManager : MonoBehaviour
         else
             play_existing_pawn(dice);
 
+        if (turn == 0) turn_informatic_text.text = "Elizabeth Swann's Move";
+        if (turn == 1) turn_informatic_text.text = "Jack Sparrow's Move";
+        if (turn == 2) turn_informatic_text.text = "Davy Jones' Move";
+        if (turn == 3) turn_informatic_text.text = "Black Pearl's Move";
+
+        if (turn == 0) speak_bubble_text.text = getBetween(ai_content, elizabeth_swann_lines.ElementAt(UnityEngine.Random.Range(0, elizabeth_swann_lines.Count() - 1)), "\\");
+        if (turn == 1) speak_bubble_text.text = getBetween(ai_content, jack_sparrow_lines.ElementAt(UnityEngine.Random.Range(0, jack_sparrow_lines.Count() - 1)), "\\");
+        if (turn == 2) speak_bubble_text.text = getBetween(ai_content, davy_jones_lines.ElementAt(UnityEngine.Random.Range(0, davy_jones_lines.Count() - 1)), "\\");
+        if (turn == 3) speak_bubble_text.text = getBetween(ai_content, black_pearl_lines.ElementAt(UnityEngine.Random.Range(0, black_pearl_lines.Count() - 1)), "\\");
+
         turn = (turn + 1) % 4;
     }
 
@@ -115,7 +148,13 @@ public class GameplayManager : MonoBehaviour
         for (int i = 0; i < pawns.Length; i++)
             pawns[i] = new PawnInfo();
 
-}
+        ai_content = File.ReadAllText("Assets/Scripts/dist/backup_dialog.json");
+
+        elizabeth_swann_lines  = ai_content.AllIndexesOf("Elizabeth Swann: ");
+        davy_jones_lines       = ai_content.AllIndexesOf("Davy Jones: ");
+        black_pearl_lines      = ai_content.AllIndexesOf("Black Pearl: ");
+        jack_sparrow_lines     = ai_content.AllIndexesOf("Jack Sparrow: ");
+    }
 
     void Update()
     {

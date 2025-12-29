@@ -103,3 +103,4 @@ InitTestScene*.unity*
 /Library
 /Library
 .vsconfig
+*.meta
