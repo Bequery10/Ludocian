@@ -78,7 +78,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7582736508829900058}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5d39669fe1397483fb35bc5d75b4c469, type: 3}
   m_Name: 
@@ -88,6 +88,9 @@ MonoBehaviour:
   tiltAmplitudeX: 1
   tiltAmplitudeZ: 3
   tiltSpeed: 0.3
+  rotationDuration: 1
+  fallingDuration: 2
+  placementDuration: 1.2
 --- !u!1001 &358669976752062741
 PrefabInstance:
   m_ObjectHideFlags: 0

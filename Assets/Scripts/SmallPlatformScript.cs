@@ -160,7 +160,7 @@ public class SmallPlatformScript : MonoBehaviour
     {
         foreach (Transform child in transform)
         {
-            if (child.name != "bouncing_platform")
+            if (child.GetComponent<Pawn>() != null)
             {
                 Take_down();
                 break;
@@ -177,7 +177,7 @@ public class SmallPlatformScript : MonoBehaviour
     IEnumerator MoveCharacter(Transform character, Vector3 from, Vector3 to, float duration)
     {
         // Optional: add a jump arc for chess-like movement
-        float arcHeight = 2f;
+        float arcHeight = 1f;
         float elapsed = 0f;
         while (elapsed < duration)
         {
